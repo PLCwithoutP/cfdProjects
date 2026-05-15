@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<CustomViewpointsConfiguration version="1.0">
+  <CustomViewpointButton0>
+    <ToolTip value="bluntedCone2D" />
+    <Configuration is_empty="0">
+      <PVCameraConfiguration description="ParaView camera configuration" version="1.0">
+        <Proxy group="views" type="RenderView" id="4888" servers="21">
+          <Property name="CameraPosition" id="4888.CameraPosition" number_of_elements="3">
+            <Element index="0" value="0.0168086516651225" />
+            <Element index="1" value="0.004621426244828851" />
+            <Element index="2" value="0.1137591772012185" />
+          </Property>
+          <Property name="CameraFocalPoint" id="4888.CameraFocalPoint" number_of_elements="3">
+            <Element index="0" value="0.0168086516651225" />
+            <Element index="1" value="0.004621426244828851" />
+            <Element index="2" value="0" />
+          </Property>
+          <Property name="CameraViewUp" id="4888.CameraViewUp" number_of_elements="3">
+            <Element index="0" value="0" />
+            <Element index="1" value="1" />
+            <Element index="2" value="0" />
+          </Property>
+          <Property name="CenterOfRotation" id="4888.CenterOfRotation" number_of_elements="3">
+            <Element index="0" value="0.028226430527865887" />
+            <Element index="1" value="0.01739177294075489" />
+            <Element index="2" value="0" />
+          </Property>
+          <Property name="RotationFactor" id="4888.RotationFactor" number_of_elements="1">
+            <Element index="0" value="1" />
+          </Property>
+          <Property name="CameraViewAngle" id="4888.CameraViewAngle" number_of_elements="1">
+            <Element index="0" value="30" />
+          </Property>
+          <Property name="CameraParallelScale" id="4888.CameraParallelScale" number_of_elements="1">
+            <Element index="0" value="0.008031334743799022" />
+          </Property>
+          <Property name="CameraParallelProjection" id="4888.CameraParallelProjection" number_of_elements="1">
+            <Element index="0" value="0" />
+            <Domain name="bool" id="4888.CameraParallelProjection.bool" />
+          </Property>
+        </Proxy>
+      </PVCameraConfiguration>
+    </Configuration>
+  </CustomViewpointButton0>
+</CustomViewpointsConfiguration>

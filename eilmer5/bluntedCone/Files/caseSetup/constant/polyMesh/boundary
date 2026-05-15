@@ -1,0 +1,42 @@
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       polyBoundaryMesh;
+    location    "constant/polyMesh";
+    object      boundary;
+}
+
+5         
+(
+    Empty
+    {
+        type Unspecified;
+        nFaces 260000;
+        startFace 259150;
+    }
+    Inlet
+    {
+        type Unspecified;
+        nFaces 650;
+        startFace 519150;
+    }
+    Lower
+    {
+        type Unspecified;
+        nFaces 200;
+        startFace 519800;
+    }
+    Upper
+    {
+        type Unspecified;
+        nFaces 200;
+        startFace 520000;
+    }
+    Walls
+    {
+        type Unspecified;
+        nFaces 650;
+        startFace 520200;
+    }
+)

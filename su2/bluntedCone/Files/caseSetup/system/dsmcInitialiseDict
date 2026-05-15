@@ -1,0 +1,41 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v1706                                 |
+|   \\  /    A nd           | Web:      www.OpenFOAM.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      dsmcInitialiseDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+configurations
+(
+    configuration
+    {
+        type			dsmcMeshFill;
+		    numberDensities
+		    {
+            			N2                1.8056e+023;
+            			O2                4.7998e+022;
+            			NO                0;
+            			N                 0;
+            			O                 0;
+		    };
+
+		    translationalTemperature     	10000;
+		    rotationalTemperature		10000;
+		    vibrationalTemperature		10000;
+                    electronicTemperature               0;
+
+		    velocity        (10022 0 0);
+	  }
+);
+
+// ************************************************************************* //

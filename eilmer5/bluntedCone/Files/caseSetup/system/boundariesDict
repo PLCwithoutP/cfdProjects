@@ -1,0 +1,104 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v1706                                 |
+|   \\  /    A nd           | Web:      http://www.openfoam.org               |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      boundariesDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+dsmcPatchBoundaries
+(
+
+     boundary
+     {
+         patchBoundaryProperties
+         {
+             patchName                           obstacle;
+         }
+ 
+         boundaryModel   dsmcDiffuseWallPatch;
+ 
+         dsmcDiffuseWallPatchProperties
+         {
+			      temperature 		300;
+			      velocity 			(0 0 0);
+         }
+     }
+    
+    boundary
+    {
+        patchBoundaryProperties
+        {
+            patchName                           inlet;
+        }
+
+        boundaryModel   dsmcDeletionPatch;
+
+        dsmcDeletionPatchProperties
+        {
+	          allSpecies		yes;
+        }
+    }
+
+    boundary
+    {
+        patchBoundaryProperties
+        {
+            patchName                           outlet;
+        }
+
+        boundaryModel   dsmcDeletionPatch;
+
+        dsmcDeletionPatchProperties
+        {
+	          allSpecies		yes;
+        }
+    }
+);
+
+dsmcCyclicBoundaries
+(
+
+);
+
+dsmcGeneralBoundaries
+(
+    boundary
+    {
+        generalBoundaryProperties
+        {
+            patchName                           inlet;
+        }
+
+        boundaryModel   dsmcFreeStreamInflowPatch;
+
+        dsmcFreeStreamInflowPatchProperties
+        {
+			      typeIds				        (N2 O2);
+			      numberDensities
+			      {
+            			N2                1.8056e+023;
+            			O2                4.7998e+022;
+			      }
+			      
+			      translationalTemperature	   10000;
+			      vibrationalTemperature      10000;
+			      rotationalTemperature       10000;			      
+
+			      velocity			        (10022 0 0);
+		    }
+    }
+
+);
+
+
+// ************************************************************************* //

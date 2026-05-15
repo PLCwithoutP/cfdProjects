@@ -1,0 +1,2 @@
+Cell ID,a,Cell Type,dt_chem,dt_therm,k,k_modes[0],k_t,massf[0]-N2,massf[1]-O2,massf[2]-N,massf[3]-O,massf[4]-NO,mu,mu_t,p,pos.x,pos.y,pos.z,rho,S,T,T_modes[0],u,u_modes[0],vel.vector_0,vel.vector_1,vel.vector_2,vel.vector_Magnitude,vel.x,vel.y,vel.z,volume
+0,1643.77,12,1e-08,-1,0.321477,0.0897579,0,0.721657,0.000451756,0.0630235,0.203472,0.0113948,0.000212731,0,4420.8,0.5,0.5,0.5,0.0022085,0,5550.83,5599.68,9.21174e+06,993625,0,2.60214e-14,0,2.60214e-14,0,2.60214e-14,0,1

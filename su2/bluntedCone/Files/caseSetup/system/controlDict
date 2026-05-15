@@ -1,0 +1,116 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v1706                                 |
+|   \\  /    A nd           | Web:      www.OpenFOAM.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    location    "system";
+    object      controlDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+application     dsmcFoam+;
+
+nTerminalOutputs    50;
+
+startFrom       latestTime;
+
+startTime       0;
+
+stopAt          endTime;
+
+endTime         2e-5;
+
+deltaT          2e-9;
+
+writeControl    runTime;
+
+writeInterval   2e-6;
+
+purgeWrite      0;
+
+writeFormat     ascii;
+
+writePrecision  10;
+
+writeCompression off;
+
+timeFormat      general;
+
+timePrecision   6;
+
+runTimeModifiable true;
+
+adjustTimeStep  yes;
+
+maxCo 1;
+
+functions
+{
+    probes
+    {
+        type            probes;
+        functionObjectLibs ("libsampling.so");
+        enabled         true;
+        writeControl   timeStep;
+        writeInterval  1;
+
+        fields
+        (
+            Ttra_mixture
+            Trot_mixture
+            Tvib_mixture
+            Telec_mixture
+            Tov_mixture
+            
+            rhoN_N2
+            rhoN_O2
+            rhoN_NO
+            rhoN_N
+            rhoN_O
+            
+            Ttra_N2
+            Ttra_O2
+            Ttra_NO
+            Ttra_N
+            Ttra_O
+            
+            Trot_N2
+            Trot_O2
+            Trot_NO
+            Trot_N
+            Trot_O
+            
+            Tvib_N2
+            Tvib_O2
+            Tvib_NO
+            Tvib_N
+            Tvib_O
+            
+            Tov_N2
+            Tov_O2
+            Tov_NO
+            Tov_N
+            Tov_O
+            
+            Telec_N2
+            Telec_O2
+            Telec_NO
+            Telec_N
+            Telec_O
+        );
+
+        probeLocations
+        (
+            (0.24 0 0)
+        );
+    }
+}
+
+// ************************************************************************* //
